@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Guru Purnima | A Tribute To Our Beloved Mam</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+PRELOADER
+========================= -->
+
+<div id="loader">
+
+<div class="loader-circle"></div>
+
+<div class="loader-content">
+
+<div class="diya">
+
+🪔
+
+</div>
+
+<h1>
+
+Happy Guru Purnima
+
+</h1>
+
+<p>
+
+Preparing A Beautiful Surprise...
+
+</p>
+
+</div>
+
+</div>
+
+<!-- =========================
+BACKGROUND
+========================= -->
+
+<div id="stars"></div>
+
+<div id="particles"></div>
+
+<div id="mouseLight"></div>
+
+<canvas id="fireCanvas"></canvas>
+
+<!-- =========================
+HERO SECTION
+========================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<span class="welcome">
+
+🙏 Welcome 🙏
+
+</span>
+
+<h1>
+
+Happy Guru<br>
+
+Guru Purnima
+
+</h1>
+
+<p>
+
+A Guru is the light that removes ignorance,
+inspires dreams,
+and transforms lives forever.
+
+Today we celebrate
+our guide,
+our inspiration,
+our beloved Mam.
+
+</p>
+
+<button id="startBtn">
+
+<i class="fa-solid fa-gift"></i>
+
+Open The Surprise
+
+</button>
+
+</div>
+
+<div class="hero-right">
+
+<div class="photo-wrapper">
+
+<div class="halo"></div>
+
+<div class="light-ring"></div>
+
+<div class="photo-card">
+
+<img src="mam.jpg"
+
+id="guruPhoto"
+
+alt="Mam">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Scroll -->
+
+<div class="scroll">
+
+<i class="fa-solid fa-angles-down"></i>
+
+</div>
+
+<!-- =========================
+ABOUT
+========================= -->
+
+<section class="about">
+
+<h2>
+
+Our Inspiration
+
+</h2>
+
+<p>
+
+A teacher is not only someone who teaches.
+
+A teacher creates confidence,
+builds dreams,
+and shapes the future.
+
+Every lesson you gave us
+will remain with us forever.
+
+</p>
+
+</section>
+<!-- =====================================
+      ROYAL ENVELOPE SECTION
+===================================== -->
+
+<section class="letter-section" id="letter">
+
+    <div class="section-heading">
+        <span>💌 A Message From Us</span>
+        <h2>To Our Beloved Mam</h2>
+        <p>
+            Click the royal envelope and read our heartfelt wishes.
+        </p>
+    </div>
+
+    <div class="envelope-area">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-top"></div>
+
+            <div class="envelope-body"></div>
+
+            <div class="letter">
+
+                <h3>Dear Mam ❤️</h3>
+
+                <p id="typingText">
+
+                    Thank you for always guiding us
+                    with patience, kindness and wisdom.
+
+                    <br><br>
+
+                    You inspired us to believe in ourselves.
+
+                    <br><br>
+
+                    Your encouragement gave us confidence
+                    to move forward in life.
+
+                    <br><br>
+
+                    We are proud to be your students.
+
+                    <br><br>
+
+                    🌸 Happy Guru Purnima 🌸
+
+                </p>
+
+                <h4>
+                    — From Your Loving Students
+                </h4>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+        MAM PHOTO SHOWCASE
+===================================== -->
+
+<section class="showcase">
+
+<div class="section-heading">
+
+<span>✨ Our Inspiration ✨</span>
+
+<h2>The Guiding Light</h2>
+
+</div>
+
+<div class="showcase-card">
+
+<div class="photo-border">
+
+<img src="mam.jpg"
+
+class="showcase-photo"
+
+alt="Mam">
+
+</div>
+
+<div class="shine"></div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+       GRATITUDE CARDS
+===================================== -->
+
+<section class="gratitude">
+
+<div class="section-heading">
+
+<span>🙏 Why We Respect You</span>
+
+<h2>Every Lesson Is A Gift</h2>
+
+</div>
+
+<div class="card-container">
+
+<div class="glass-card reveal">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h3>Knowledge</h3>
+
+<p>
+
+Thank you for sharing
+knowledge that will stay
+with us forever.
+
+</p>
+
+</div>
+
+<div class="glass-card reveal">
+
+<i class="fa-solid fa-lightbulb"></i>
+
+<h3>Guidance</h3>
+
+<p>
+
+You showed us
+the right direction
+whenever we needed it.
+
+</p>
+
+</div>
+
+<div class="glass-card reveal">
+
+<i class="fa-solid fa-heart"></i>
+
+<h3>Care</h3>
+
+<p>
+
+Your kindness,
+support and motivation
+mean everything to us.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+        QUOTE SECTION
+===================================== -->
+
+<section class="quote-section">
+
+<div class="quote-box">
+
+<i class="fa-solid fa-quote-left"></i>
+
+<h2 id="quote">
+
+"A Guru lights the lamp of wisdom that never fades."
+
+</h2>
+
+<i class="fa-solid fa-quote-right"></i>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+        SURPRISE BUTTON
+===================================== -->
+
+<section class="surprise-section">
+
+<h2>
+
+One More Surprise Awaits...
+
+</h2>
+
+<p>
+
+Click below and experience
+our special tribute.
+
+</p>
+
+<button id="surpriseBtn">
+
+✨ Reveal Surprise ✨
+
+</button>
+
+</section>
+<!-- =====================================
+      CINEMATIC PHOTO VIEWER
+===================================== -->
+
+<div id="viewer">
+
+    <div class="viewer-overlay"></div>
+
+    <div class="viewer-card">
+
+        <div class="viewer-glow"></div>
+
+        <div class="viewer-ring"></div>
+
+        <img id="viewerImage"
+             src="mam.jpg"
+             alt="Mam">
+
+        <button id="closeViewer">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================
+      PARTICLE LAYERS
+===================================== -->
+
+<div id="flowers"></div>
+
+<div id="hearts"></div>
+
+<div id="sparkles"></div>
+
+
+<!-- =====================================
+      FIREWORK CANVAS
+===================================== -->
+
+<canvas id="fireworks"></canvas>
+
+
+<!-- =====================================
+      FINAL THANK YOU
+===================================== -->
+
+<section class="thanks">
+
+    <div class="thanks-bg"></div>
+
+    <div class="thanks-content">
+
+        <h1>
+
+            Happy Guru Purnima
+
+        </h1>
+
+        <h2>
+
+            Dear Mam ❤️
+
+        </h2>
+
+        <p>
+
+            "A teacher takes a hand,
+
+            opens a mind,
+
+            and touches a heart."
+
+        </p>
+
+        <button id="celebrateBtn">
+
+            🎆 Celebrate
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+      TEAM SECTION
+===================================== -->
+<section class="team">
+
+    <h2>
+
+        With Love ❤️
+
+    </h2>
+
+    <p>
+
+        From Your Loving Students
+
+    </p>
+
+    <div class="team-box">
+
+        <div class="member">
+
+         Team 99
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+      FOOTER
+===================================== -->
+
+<footer>
+
+    <h3>
+
+        🌸 Happy Guru Purnima 🌸
+
+    </h3>
+
+    <p>
+
+        Thank You Mam For Being Our Inspiration ❤️
+
+    </p>
+
+</footer>
+
+
+<!-- =====================================
+      AUDIO
+===================================== -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music/guru.mp3" type="audio/mpeg">
+
+</audio>
+
+
+<!-- =====================================
+      JAVASCRIPT
+===================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
